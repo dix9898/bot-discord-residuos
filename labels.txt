@@ -1,0 +1,3 @@
+0 carton
+1 organico
+2 plastico
